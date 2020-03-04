@@ -7,6 +7,7 @@ The current version of the book is an early draft. The following identifies item
 * Section 2.3: Introduce SD-WAN as a similar use case.
 * Section 2.5: An illustrative example of INT would be helpful.
 
+* Section 4.2: Say more about metadata (and possibly give an example).
 * Section 4.3: Introduce BMv2 somewhere in this discussion.
 
 * Section 5.2: Make sure code example aligns with on-going commentary.
