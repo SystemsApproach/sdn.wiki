@@ -10,8 +10,6 @@ The current version of the book is an early draft. The following identifies item
 * Section 4.2: Say more about metadata (and possibly give an example).
 * Section 4.3: Introduce BMv2 somewhere in this discussion.
 
-* Section 5.2: Make sure code example aligns with on-going commentary.
-
 * Section 6.1: Give examples of how ONOS informed (led to new features in) Atomix.
 * Section 6.3: Simply code example, maybe showing concrete values (e.g., corresponding to SR example in Section 7.2).
 
