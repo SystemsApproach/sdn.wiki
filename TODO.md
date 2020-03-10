@@ -11,7 +11,7 @@ The current version of the book is an early draft. The following identifies item
 * Section 4.3: Introduce BMv2 somewhere in this discussion.
 
 * Section 6.1: Give examples of how ONOS informed (led to new features in) Atomix.
-* Section 6.3: Simply code example, maybe showing concrete values (e.g., corresponding to SR example in Section 7.2).
+* Section 6.3: Use a better/simpler code example for Flow Objectives, maybe showing concrete values.
 
 * Section 8.2: Give specific impacts on ONOS.
 
