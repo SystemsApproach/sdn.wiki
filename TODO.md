@@ -14,7 +14,7 @@ The current version of the book is an early draft. The following identifies item
 * Section 6.3: Use a better/simpler code example for Flow Objectives.
 
 * Section 7.2: Add sidebar about SRv6.
-* Section 7.2: Expand discussion about EMCP.
+* Section 7.2: Expand discussion about ECMP.
 * Section 7.2: Add discussion about vRouter.
 * Section 7.2: Add discussion about QinQ (and access network traffic).
 
