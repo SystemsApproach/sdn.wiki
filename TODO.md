@@ -14,7 +14,8 @@ The current version of the book is an early draft. The following identifies item
 * Section 6.3: Use a better/simpler code example for Flow Objectives.
 
 * Section 7.2: Add sidebar about SRv6.
-* Section 7.2: Expand discussion about ECMP.
+* Section 7.2: Expand discussion about ECMP; tie to port groups.
 * Section 7.2: Add discussion about QinQ (and access network traffic).
+* Section 7.3: Connect the dots by tracing packets through the data plane.
 
 
