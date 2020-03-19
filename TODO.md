@@ -15,7 +15,6 @@ The current version of the book is an early draft. The following identifies item
 
 * Section 7.2: Add sidebar about SRv6.
 * Section 7.2: Expand discussion about ECMP.
-* Section 7.2: Add discussion about vRouter.
 * Section 7.2: Add discussion about QinQ (and access network traffic).
 
 
