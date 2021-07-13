@@ -2,8 +2,8 @@ We're starting to think about new/expanded/updated material for 2E. Suggestions 
 
 * Additional Figures in early chapters
 * Update terminology to match latest SD-Fabric (instead of Trellis)
-* Add chapter on Network Virtualization **[Draft complete: New Chapter 8]**
-* Add chapter on Access Networks
+* Add chapter on Network Virtualization **[Draft merged: New Chapter 8]**
+* Add chapter on Access Networks **[In progress: ``access`` branch]**
   * Disaggregation & Trends (e.g., O-RAN)
   * SD-PON 
   * SD-RAN
