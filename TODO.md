@@ -1,6 +1,6 @@
 We're starting to think about new/expanded/updated material for 2E. Suggestions welcome.
 
-* Additional Figures in early chapters
+* Additional Figures in early chapters **[In progress: TE and Network Virtualization added]**
 * Update terminology to match latest SD-Fabric (instead of Trellis)
 * Add chapter on Network Virtualization **[Draft merged: New Chapter 8]**
 * Add chapter on Access Networks **[In progress: ``access`` branch]**
